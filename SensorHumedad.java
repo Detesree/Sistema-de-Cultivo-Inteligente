@@ -9,7 +9,7 @@ class SensorHumedad {
     }
 
     public void notificarCambio() {
-        System.out.println("\n Cambio detectado en la humedad del suelo...");
+        System.out.println("\n🔔 Cambio detectado en la humedad del suelo...");
         for (Enumeration e = observadores.elements(); e.hasMoreElements();) {
             ((ObservadorHumedad) e.nextElement()).alerta();
         }
